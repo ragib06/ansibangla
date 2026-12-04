@@ -1,6 +1,6 @@
 # ANSI Bangla (ansibangla.cc)
 
-> Free converter from Bijoy (ANSI) Bangla, typed in SutonnyMJ and other Bijoy "MJ" fonts, to Unicode Bangla. It converts whole PDF and Word (.docx) files, keeping their pages, pictures, tables and formatting, and also pasted text. Outputs: Unicode PDF with the same layout, Word, EPUB e-book and Markdown. Runs entirely in the browser; files are not uploaded. The Unicode output works with Nikosh (NikoshBAN) and any other Unicode Bangla font.
+> Free converter from Bijoy (ANSI) Bangla, typed in SutonnyMJ ("Sutonny") and other Bijoy "MJ" fonts, to Unicode Bangla. It converts whole PDF and Word (.docx) files, keeping their pages, pictures, tables and formatting, and also pasted text. Outputs: Unicode PDF with the same layout, Word, EPUB e-book and Markdown. Runs entirely in the browser; files are not uploaded. The Unicode output works with Nikosh (NikoshBAN) and any other Unicode Bangla font.
 
 Bangla: বিজয় (সুতন্বী এমজে) থেকে ইউনিকোড রূপান্তর, পুরো পিডিএফ ও ওয়ার্ড ফাইল লেআউট ঠিক রেখে, আর ই-বুক (EPUB) তৈরি।
 
@@ -11,6 +11,7 @@ Bangla: বিজয় (সুতন্বী এমজে) থেকে ইউ
 
 ## Facts
 
+- Sutonny and Bijoy: SutonnyMJ is the most common Bijoy font, so "Sutonny to Unicode" and "Bijoy to Unicode" mean the same conversion. SutonnyOMJ (shipped with Avro) is already Unicode.
 - What it is for: books and documents typed in Bijoy: publishers, writers and offices moving to Unicode, and anyone whose Bijoy PDF copies out as gibberish.
 - PDF input: each page is rebuilt at its original size and positions in a Unicode font (Noto Serif Bengali), so text becomes searchable and copyable. Scanned PDFs (pictures of pages) have no text to convert.
 - Word input: only SutonnyMJ text changes; styles, tables, pictures, headers and footers stay. Page numbers stay in Bangla digits. Old .doc files must be saved as .docx first. An already-Unicode .docx (for example an edited earlier output) can be turned into PDF, EPUB or Markdown.
